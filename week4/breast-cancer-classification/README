@@ -1,0 +1,22 @@
+# Breast Cancer Classification
+
+An educational binary-classification project using the Wisconsin Diagnostic
+Breast Cancer dataset. It compares Logistic Regression and SVM after scaling
+and PCA, and reports recall for malignant cases.
+
+> This project is not a medical device and must not be used for diagnosis,
+> treatment, screening, or clinical decisions.
+
+## Dataset
+
+The script uses scikit-learn's bundled copy of the UCI Wisconsin diagnostic
+dataset. It contains 569 examples and 30 numeric measurements derived from
+digitized fine-needle aspirate images.
+
+## Setup and train
+
+```powershell
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python src/train_model.py
