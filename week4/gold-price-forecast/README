@@ -1,0 +1,20 @@
+# Gold Price Forecasting
+
+An educational time-series regression project. It forecasts the next observed
+GLD price using historical GLD, SPX, USO, SLV, and EUR/USD values. It creates
+lag and rolling-average features, compares XGBoost and CatBoost, and evaluates
+them with chronological data splits.
+
+## Data setup
+
+Download `gld_price_data.csv` from the Kaggle Gold Price Data page and place it
+at `data/gld_price_data.csv`. The expected columns are `Date`, `GLD`, `SPX`,
+`USO`, `SLV`, and `EUR/USD`.
+
+## Install and run
+
+```powershell
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python src/train_forecast.py

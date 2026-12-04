@@ -1,0 +1,2 @@
+reference_date,forecast_horizon,predicted_GLD,model
+2018-05-16,next trading observation,122.7597,XGBoost
