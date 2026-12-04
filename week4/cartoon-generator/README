@@ -1,0 +1,23 @@
+# Cartoon Filter with OpenCV
+
+Convert portrait or landscape photos into cartoon-style images using OpenCV.
+The filter smooths colors while preserving edges, reduces the color palette,
+and draws outlines with adaptive thresholding.
+
+This project uses traditional image processing; it does not train or run an
+AI model.
+
+## Features
+
+- Edge-preserving smoothing with a bilateral filter
+- Color quantization for a posterized effect
+- Pencil-style outlines from grayscale and adaptive thresholding
+- Adjustable color levels, edge strength, and output size
+
+## Project files
+
+```text
+cartoon-generator/
+├── README.md
+├── requirements.txt
+└── cartoonify.py

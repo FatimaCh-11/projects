@@ -1,0 +1,21 @@
+# Plant Disease Prediction
+
+An educational image-classification project using handcrafted OpenCV and
+GLCM features with SVM and Random Forest classifiers.
+
+## Features
+
+- Extracts HSV color histograms, GLCM texture statistics, and contour shape
+  features from leaf photographs.
+- Filters the PlantVillage folders to tomato, potato, and corn classes.
+- Compares SVM and Random Forest using a validation split.
+- Reports test-set accuracy, macro F1, per-class metrics, and a confusion
+  matrix.
+- Predicts a dataset class for a single image.
+
+## Dataset setup
+
+Clone PlantVillage:
+
+```bash
+git clone https://github.com/spMohanty/PlantVillage-Dataset.git data/PlantVillage-Dataset
