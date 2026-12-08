@@ -1,0 +1,16 @@
+feature,importance
+numeric__amount,1063
+isolation_anomaly_score,990
+numeric__seconds_since_previous,863
+numeric__hour,515
+numeric__day_of_week,277
+numeric__amount_sum_prev_24h,123
+category__merchant_category_Bill Payment,64
+numeric__device_changed,56
+category__merchant_category_EMI,50
+category__merchant_category_P2M,44
+category__merchant_category_Subscription,43
+category__merchant_category_P2P,41
+numeric__off_hours,37
+category__merchant_category_Recharge,34
+numeric__txn_count_prev_1h,0
